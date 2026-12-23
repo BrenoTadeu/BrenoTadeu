@@ -1,6 +1,7 @@
 <img 
     src="https://capsule-render.vercel.app/api?type=waving&color=0:6a0dad,100:8a2be2&height=180&section=header&text=Hi!%20I'm%20Breno%20Tadeu&fontColor=ffffff&fontSize=40"
   />
+  <br>
   &nbsp; 🎓 Student the Science Computer  
   &nbsp; 💻 Training in the back-end development with Java <br>
  &nbsp;
